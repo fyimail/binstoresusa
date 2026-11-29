@@ -16,7 +16,7 @@ const metroNote = cityName === "Dallas" ? "Stores listed here are in Dallas and 
 ---
 <Layout title={`${cityStores.length} Bin Stores in ${cityName}, ${stateAbbr} - Bin Stores USA`} description={`Bin stores in ${cityName}, ${stateName}. ${cityStores.length} stores listed, with store names and addresses${cityStores.some((s) => s.link) ? ", and links to public listings" : ""}.`}>
   <p><a href="/">Home</a> - <a href={`/${Astro.params.state}/`}>{stateName} Bin Stores</a></p>
-  <h1>Bin Stores in {cityName}, {stateAbbr}</h1>
+  <h1>{cityStores.length} Bin Stores in {cityName}, {stateAbbr}</h1>
   <p class="lead">{cityStores.length} bin {cityStores.length === 1 ? "store" : "stores"} listed in {cityName}, {stateName}.</p>
   {content && <p>{content.intro}</p>}
   {metroNote && <p class="note">{metroNote}</p>}

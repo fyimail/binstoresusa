@@ -13,9 +13,9 @@ const intro = stateContent[Astro.params.state];
 const stateStores = stores.filter((s) => s.stateSlug === Astro.params.state);
 const cities = [...new Map(stateStores.map((s) => [s.citySlug, { city: s.city, slug: s.citySlug, count: stateStores.filter((x) => x.citySlug === s.citySlug).length }])).values()].sort((a, b) => a.city.localeCompare(b.city));
 ---
-<Layout title={`Bin Stores in ${stateName} - Bin Stores USA`} description={`A links directory of bin stores in ${stateName}. Browse bin stores by city, with store names and addresses${stateStores.some((s) => s.link) ? ", and links to public listings" : ""}.`}>
+<Layout title={`${stateStores.length} Bin Stores in ${stateName} - Bin Stores USA`} description={`A links directory of bin stores in ${stateName}. Browse bin stores by city, with store names and addresses${stateStores.some((s) => s.link) ? ", and links to public listings" : ""}.`}>
   <p><a href="/">Home</a></p>
-  <h1>Bin Stores in {stateName}</h1>
+  <h1>{stateStores.length} Bin Stores in {stateName}</h1>
   <p class="lead">{stateStores.length} bin stores listed in {stateName}, across {cities.length} {cities.length === 1 ? "city" : "cities"}. Pick a city to see the stores listed there.</p>
   {intro && <p>{intro}</p>}
   <ul class="grid">
