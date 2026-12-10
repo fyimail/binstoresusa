@@ -622,5 +622,31 @@
     "state": "Illinois",
     "stateAbbr": "IL",
     "stateSlug": "illinois"
+  },
+  {
+    "address": "4001 E Busch Blvd, Tampa, FL 33617",
+    "checked": "2026-12-10",
+    "city": "Tampa",
+    "citySlug": "tampa",
+    "id": "tampa-hotbins",
+    "link": "https://www.hotbins.com/",
+    "name": "Hotbins",
+    "source": "Hotbins, own site",
+    "state": "Florida",
+    "stateAbbr": "FL",
+    "stateSlug": "florida"
+  },
+  {
+    "address": "8707 Temple Terrace Hwy, Temple Terrace, FL 33637",
+    "checked": "2026-12-10",
+    "city": "Tampa",
+    "citySlug": "tampa",
+    "id": "tampa-treasure-hunt-bins",
+    "link": "https://www.instagram.com/treasurehuntbins3",
+    "name": "Treasure Hunt Bins",
+    "source": "Treasure Hunt Bins, Instagram place page",
+    "state": "Florida",
+    "stateAbbr": "FL",
+    "stateSlug": "florida"
   }
 ]
