@@ -648,5 +648,31 @@
     "state": "Florida",
     "stateAbbr": "FL",
     "stateSlug": "florida"
+  },
+  {
+    "address": "730 Sand Lake Rd Ste 106, Orlando, FL 32809",
+    "checked": "2026-12-10",
+    "city": "Orlando",
+    "citySlug": "orlando",
+    "id": "orlando-crazy-hot-buys",
+    "link": "https://instagram.com/crazyhotbuys_",
+    "name": "Crazy Hot Buys",
+    "source": "Crazy Hot Buys, Instagram page",
+    "state": "Florida",
+    "stateAbbr": "FL",
+    "stateSlug": "florida"
+  },
+  {
+    "address": "6354 N Orange Blossom Trail, Orlando, FL 32810",
+    "checked": "2026-12-10",
+    "city": "Orlando",
+    "citySlug": "orlando",
+    "id": "orlando-deals-mania",
+    "link": "https://www.instagram.com/dealsmania_orlando",
+    "name": "Deals Mania",
+    "source": "Deals Mania, Instagram page",
+    "state": "Florida",
+    "stateAbbr": "FL",
+    "stateSlug": "florida"
   }
 ]
