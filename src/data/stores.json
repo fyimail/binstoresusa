@@ -674,5 +674,70 @@
     "state": "Florida",
     "stateAbbr": "FL",
     "stateSlug": "florida"
+  },
+  {
+    "address": "6900 San Pedro Ave Ste 119, San Antonio, TX 78216",
+    "checked": "2026-12-11",
+    "city": "San Antonio",
+    "citySlug": "san-antonio",
+    "id": "san-antonio-big-outlet",
+    "link": "https://www.instagram.com/bigoutletsatx",
+    "name": "Big Outlet By Doorbuster Deals",
+    "source": "Big Outlet By Doorbuster Deals, Instagram page",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas"
+  },
+  {
+    "address": "5538 Walzem Rd Ste 103, San Antonio, TX 78218",
+    "checked": "2026-12-11",
+    "city": "San Antonio",
+    "citySlug": "san-antonio",
+    "id": "san-antonio-black-friday-deals-walzem",
+    "link": "https://www.facebook.com/profile.php?id=61551797902401",
+    "name": "Black Friday Deals",
+    "source": "Black Friday Deals San Antonio, Facebook page",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas"
+  },
+  {
+    "address": "100 Crossroads Blvd, Balcones Heights, TX 78201",
+    "checked": "2026-12-11",
+    "city": "San Antonio",
+    "citySlug": "san-antonio",
+    "id": "san-antonio-black-friday-deals-crossroads",
+    "link": "https://www.facebook.com/profile.php?id=100064499702892",
+    "name": "Black Friday Deals",
+    "source": "Black Friday Deals San Antonio, Facebook page",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas"
+  },
+  {
+    "address": "1119 S General McMullen Dr, San Antonio, TX 78237",
+    "checked": "2026-12-11",
+    "city": "San Antonio",
+    "citySlug": "san-antonio",
+    "id": "san-antonio-deals-outlet-bin-store",
+    "link": "https://www.facebook.com/DealsOutletBinStore",
+    "name": "Deals Outlet Bin Store",
+    "source": "Deals Outlet Bin Store, Facebook page",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas"
+  },
+  {
+    "address": "215 Coca-Cola Pl Unit 115, San Antonio, TX 78219",
+    "checked": "2026-12-11",
+    "city": "San Antonio",
+    "citySlug": "san-antonio",
+    "id": "san-antonio-bins-at-the-warehouse",
+    "link": "https://www.instagram.com/binsatthewarehouse",
+    "name": "Bins @ The Warehouse",
+    "source": "Bins @ The Warehouse, Instagram page",
+    "state": "Texas",
+    "stateAbbr": "TX",
+    "stateSlug": "texas"
   }
 ]
