@@ -739,5 +739,31 @@
     "state": "Texas",
     "stateAbbr": "TX",
     "stateSlug": "texas"
+  },
+  {
+    "address": "6801 Dixie Hwy #146, Louisville, KY 40258",
+    "checked": "2026-12-11",
+    "city": "Louisville",
+    "citySlug": "louisville",
+    "id": "louisville-where-ya-bin",
+    "link": "https://www.whereyabinstores.com/",
+    "name": "Where Ya Bin",
+    "source": "Where Ya Bin, own site",
+    "state": "Kentucky",
+    "stateAbbr": "KY",
+    "stateSlug": "kentucky"
+  },
+  {
+    "address": "6201 Preston Hwy Ste D, Louisville, KY 40219",
+    "checked": "2026-12-11",
+    "city": "Louisville",
+    "citySlug": "louisville",
+    "id": "louisville-goodwill-2nd-chance-outlet",
+    "link": "https://www.goodwillkyoutlet.org/",
+    "name": "Goodwill 2nd Chance Outlet",
+    "source": "Goodwill 2nd Chance Outlet, own site",
+    "state": "Kentucky",
+    "stateAbbr": "KY",
+    "stateSlug": "kentucky"
   }
 ]
